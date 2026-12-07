@@ -1,8 +1,14 @@
 <p align="center">
-  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-loop.mp4" title="Download the four-second MP4">
+  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-loop.mp4?v=devil-union" title="Download Asta's True Devil Union transformation">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-still.jpg" />
-      <img src="assets/asta-loop.gif" width="360" alt="Download the four-second MP4 of Asta from Black Clover" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-still.jpg?v=devil-union" />
+      <img src="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-loop.gif?v=devil-union" width="350" alt="Asta transforms into True Devil Union. Download the four-second MP4." />
+    </picture>
+  </a>
+  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-yuno-fist-bump.mp4" title="Download the Asta and Yuno fist bump">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-yuno-fist-bump.jpg" />
+      <img src="assets/asta-yuno-fist-bump.gif" width="350" alt="Asta and Yuno fist bump. Download the four-second MP4." />
     </picture>
   </a>
 </p>
