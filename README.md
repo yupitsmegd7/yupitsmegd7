@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="#selected-projects">Projects</a> ·
-  <a href="#toolkit">Toolkit</a> ·
-  <a href="#contribution-snake">Contribution snake</a> ·
-  <a href="#connect">Connect</a>
+  <a href="#user-content-selected-projects">Projects</a> ·
+  <a href="#user-content-toolkit">Toolkit</a> ·
+  <a href="#user-content-contribution-snake">Contribution snake</a> ·
+  <a href="#user-content-connect">Connect</a>
 </p>
 
 ## About
