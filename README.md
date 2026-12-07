@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="assets/asta-loop.mp4" title="Watch the four-second video">
+  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-loop.mp4" title="Download the four-second MP4">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-still.jpg" />
-      <img src="assets/asta-loop.gif" width="360" alt="Watch the four-second animation of Asta from Black Clover" />
+      <img src="assets/asta-loop.gif" width="360" alt="Download the four-second MP4 of Asta from Black Clover" />
     </picture>
   </a>
 </p>
