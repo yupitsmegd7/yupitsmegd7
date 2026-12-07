@@ -1,80 +1,21 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Gourav Dutta — Machine learning, useful software, and ideas made real" title="Gourav Dutta — Machine learning, useful software, and ideas made real" />
+  <img src="assets/atelier.svg" width="100%" alt="Gourav Dutta — Machine learning and web development. A gilded astrolabe turns on a Renaissance-inspired manuscript cover." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/yupitsmegd7?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-22d3ee?style=for-the-badge&amp;logo=github&amp;logoColor=0b1120" alt="Explore my repositories" title="Explore my repositories" /></a>
-  <a href="https://vatavarnam-1.onrender.com/"><img src="https://img.shields.io/badge/TRY_VATAVARNAM-a78bfa?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=0b1120" alt="Try Vatavarnam" title="Try Vatavarnam" /></a>
-  <a href="https://github.com/yupitsmegd7"><img src="https://img.shields.io/github/followers/yupitsmegd7?label=FOLLOW&amp;style=for-the-badge&amp;color=22d3ee&amp;labelColor=111827" alt="GitHub followers" title="GitHub followers" /></a>
+  <a href="#selected-projects">Projects</a> ·
+  <a href="#toolkit">Toolkit</a> ·
+  <a href="#contribution-snake">Contribution snake</a> ·
+  <a href="#connect">Connect</a>
 </p>
 
-## `01 / whoami`
+## About
 
-I'm **Gourav Dutta**, a Computer Science undergraduate at **KIIT University**, working toward becoming a **Machine Learning Engineer**.
+I'm **Gourav Dutta**, a Computer Science undergraduate at **KIIT University** (2025–2029) and an aspiring **Machine Learning Engineer**. I build full-stack apps and interactive simulations, with a focus on turning data into tools people can use. My projects span air quality, environmental monitoring, adaptive learning, and everyday utilities.
 
-I build across **machine learning, full-stack development, and interactive simulations**, with a growing interest in turning data and ideas into tools people can actually use. My projects explore air quality, environmental monitoring, adaptive learning, accessible information, and everyday utilities—usually starting with a question I want to solve for myself or my community.
+I’m also the **OpenAI Student Collective Campus Lead at KIIT** and write stories and poetry. That creative work shapes the reading and learning experiences I build.
 
-I'm learning the complete journey: preparing data, experimenting with models, building APIs, designing interfaces, and connecting those pieces into a working application. I care about understanding what a system does well, where it falls short, and how each iteration can make it more useful.
-
-Beyond code, I'm a **writer of stories and poetry**. That creative side shapes the reading spaces, visual themes, and learning experiences I build. I'm also the **OpenAI Student Collective Campus Lead at KIIT**, bringing my interest in AI into student learning and community projects.
-
-```python
-class Gourav:
-    location = "India"
-    education = "B.Tech CSE · KIIT · 2025–2029"
-    interests = ["Machine Learning", "NLP", "Web Apps", "Simulations"]
-    approach = "Build → test → understand → improve"
-```
-
-## `02 / toolbox`
-
-**Web & application development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="48" height="48" alt="HTML5" title="HTML5" />
-  <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="48" height="48" alt="CSS3" title="CSS3" />
-  <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" title="React" />
-  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />
-  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="48" height="48" alt="Node.js" title="Node.js" />
-</p>
-
-**Python, machine learning & data**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="48" height="48" alt="Python" title="Python" />
-  <img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" width="48" height="48" alt="scikit-learn" title="scikit-learn" />
-  <img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="48" height="48" alt="Flask" title="Flask" />
-  <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="48" height="48" alt="FastAPI" title="FastAPI" />
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="48" height="48" alt="MySQL" title="MySQL" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&amp;logo=numpy&amp;logoColor=4DABCF" alt="NumPy" title="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-111827?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" title="pandas" />
-  <img src="https://img.shields.io/badge/spaCy-111827?style=flat-square&amp;logo=spacy&amp;logoColor=09A3D5" alt="spaCy" title="spaCy" />
-  <img src="https://img.shields.io/badge/Jupyter-111827?style=flat-square&amp;logo=jupyter&amp;logoColor=F37626" alt="Jupyter" title="Jupyter" />
-</p>
-
-**Fundamentals & developer tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="48" height="48" alt="C" title="C" />
-  <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="48" height="48" alt="C++" title="C++" />
-  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" title="Git" />
-  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" title="GitHub" />
-  <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="48" height="48" alt="Visual Studio Code" title="Visual Studio Code" />
-</p>
-<p>
-  <a href="https://github.com/yupitsmegd7/DSA_Self"><img src="https://img.shields.io/badge/DSA-PRACTICE-22d3ee?style=for-the-badge&amp;labelColor=111827" alt="My DSA practice repository" title="My DSA practice repository" /></a>
-  <a href="https://leetcode.com/u/yupitsmegd/"><img src="https://img.shields.io/badge/LeetCode-111827?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" title="LeetCode" /></a>
-</p>
-
-## `03 / projects`
-
-<p>From environmental data and learning tools to practical utilities and creative spaces—here is what I've been building.</p>
-
-**Recent builds / in the spotlight**
+## Selected projects
 
 <table>
 <tr>
@@ -121,7 +62,7 @@ class Gourav:
 </tr>
 </table>
 
-**More from my workshop**
+### More from my workshop
 
 <table>
 <tr>
@@ -156,9 +97,19 @@ class Gourav:
 
 **Inside the workshop:** [Simple ML — models, notebooks & experiments](https://github.com/yupitsmegd7/Simple_ML) · [The Marksman — news aggregation](https://github.com/yupitsmegd7/The_Marksman) · [DSA practice](https://github.com/yupitsmegd7/DSA_Self) · [Backend foundations — Node.js, Express & MongoDB](https://github.com/yupitsmegd7/intro_to_backend)
 
-## `04 / contribution trail`
+## Toolkit
 
-Every square is part of the journey. This snake follows my GitHub contribution history and refreshes daily.
+| Area | Tools |
+| --- | --- |
+| Machine learning & data | Python, scikit-learn, NumPy, pandas, spaCy, Jupyter |
+| Web & APIs | HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Flask, FastAPI |
+| Foundations & developer tools | C, C++, MySQL, Git, GitHub, Visual Studio Code |
+
+[DSA practice](https://github.com/yupitsmegd7/DSA_Self) · [LeetCode](https://leetcode.com/u/yupitsmegd/)
+
+## Contribution snake
+
+This snake traces my GitHub contribution history and refreshes daily.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/output/github-snake-dark.svg" />
@@ -170,9 +121,8 @@ Every square is part of the journey. This snake follows my GitHub contribution h
   <a href="https://github.com/yupitsmegd7/yupitsmegd7/actions/workflows/snake.yml"><img src="https://github.com/yupitsmegd7/yupitsmegd7/actions/workflows/snake.yml/badge.svg" alt="Contribution Snake workflow status" title="Contribution Snake workflow status" /></a>
 </p>
 
-## `05 / let's build`
+## Connect
 
-Interested in **applied ML, useful web apps, or interactive learning tools**? Explore a repository, open an issue with an idea, or build on something here.
+Interested in applied ML, useful web apps, or interactive learning tools? Explore my repositories or get in touch on LinkedIn.
 
-<p align="center"><b>Curiosity in. Useful software out.</b><br /><sub>Gourav Dutta · @yupitsmegd7</sub></p>
-
+[All repositories](https://github.com/yupitsmegd7?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/gourav-dutta-958892299/) · [Instagram](https://www.instagram.com/yupitsmegd7/)

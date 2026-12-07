@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" role="img" aria-labelledby="title description">
+  <title id="title">Gourav Dutta</title>
+  <desc id="description">An engraved brass astrolabe turns slowly against a burgundy and midnight-blue manuscript cover.</desc>
+  <style>
+    .dial { animation: revolve 38s linear infinite; transform-origin: 0 0; }
+    .star { animation: glimmer 5s ease-in-out infinite; }
+    .star-offset { animation-delay: -2.5s; }
+    @keyframes revolve { to { transform: rotate(360deg); } }
+    @keyframes glimmer { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .dial, .star { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="cover" x2="1" y2=".45" gradientUnits="objectBoundingBox">
+      <stop stop-color="#3b1824" />
+      <stop offset=".51" stop-color="#261522" />
+      <stop offset="1" stop-color="#111d2c" />
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#946037" />
+      <stop offset=".42" stop-color="#f0cf8d" />
+      <stop offset=".68" stop-color="#a36e42" />
+      <stop offset="1" stop-color="#dab376" />
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#956342" stop-opacity=".28" />
+      <stop offset=".76" stop-color="#59343d" stop-opacity=".16" />
+      <stop offset="1" stop-color="#372238" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0M-3 3 3-3M3 9 9 3" stroke="#f0cf8d" stroke-opacity=".045" stroke-width=".65" />
+    </pattern>
+    <path id="corner" d="M0 45C0 19 19 0 45 0M0 34C5 14 14 5 34 0M5 28C18 26 25 17 28 5C20 12 12 13 5 28ZM11 12Q13 6 21 5Q18 11 11 12Z" />
+    <path id="spark" d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8Z" />
+    <path id="tick" d="M0-100v9" />
+    <g id="quadrant">
+      <use href="#tick" />
+      <use href="#tick" transform="rotate(15)" />
+      <use href="#tick" transform="rotate(30)" />
+      <use href="#tick" transform="rotate(45)" />
+      <use href="#tick" transform="rotate(60)" />
+      <use href="#tick" transform="rotate(75)" />
+    </g>
+    <g id="filigree" fill="none" stroke="#c79b66" stroke-linecap="round">
+      <path d="M0 0h138m20 0h138M130 0c-9 0-17-15-25-9-4 3-2 8 2 8m59 1c9 0 17-15 25-9 4 3 2 8-2 8" />
+      <path d="m148-7 7 7-7 7-7-7Z" fill="#e1ba7a" stroke="none" />
+      <circle cx="0" cy="0" r="2.5" fill="#c79b66" />
+      <circle cx="296" cy="0" r="2.5" fill="#c79b66" />
+    </g>
+  </defs>
+
+  <rect width="960" height="338" rx="14" fill="url(#cover)" />
+  <rect x="23" y="23" width="914" height="292" fill="url(#paper)" />
+  <ellipse cx="746" cy="161" rx="186" ry="143" fill="url(#halo)" />
+  <rect x="12" y="12" width="936" height="314" rx="8" fill="none" stroke="url(#brass)" opacity=".8" />
+  <rect x="22" y="22" width="916" height="294" rx="3" fill="none" stroke="#ca9b6b" opacity=".39" />
+  <g fill="none" stroke="#cfaa74" opacity=".8">
+    <use href="#corner" transform="translate(24 24)" />
+    <use href="#corner" transform="translate(936 24) scale(-1 1)" />
+    <use href="#corner" transform="translate(24 314) scale(1 -1)" />
+    <use href="#corner" transform="translate(936 314) scale(-1 -1)" />
+  </g>
+
+  <use href="#filigree" transform="translate(82 104)" />
+  <text x="77" y="183" fill="#f7e7c7" font-family="Georgia, 'Times New Roman', serif" font-size="72">Gourav Dutta</text>
+  <text x="82" y="229" fill="#e4bb82" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="2">MACHINE LEARNING · WEB DEVELOPMENT</text>
+
+  <g transform="translate(746 160)">
+    <g fill="none" stroke="#cfaa74" opacity=".36">
+      <circle r="132" stroke-dasharray="1 7" stroke-linecap="round" />
+      <path d="M-145 0H145M0-123V130M-101-101 101 101M101-101-101 101" stroke-dasharray="2 5" />
+    </g>
+    <circle r="116" fill="#24202b" fill-opacity=".78" stroke="url(#brass)" stroke-width="2.8" />
+    <circle r="109" fill="none" stroke="#c99c66" />
+    <circle r="104" fill="none" stroke="#7d5948" />
+    <circle r="89" fill="none" stroke="#c99c66" />
+    <circle r="84" fill="none" stroke="#7d5948" />
+    <g fill="none" stroke="#dfbb7c" opacity=".72">
+      <use href="#quadrant" />
+      <use href="#quadrant" transform="rotate(90)" />
+      <use href="#quadrant" transform="rotate(180)" />
+      <use href="#quadrant" transform="rotate(270)" />
+      <path d="M0-82V82M-82 0H82" stroke-dasharray="1 4" />
+      <ellipse rx="48" ry="81" />
+      <ellipse rx="81" ry="40" />
+      <circle r="64" stroke-width=".6" />
+    </g>
+    <g class="dial">
+      <g fill="none" stroke="url(#brass)" stroke-width="2">
+        <ellipse rx="80" ry="26" transform="rotate(-35)" />
+        <ellipse rx="74" ry="32" transform="rotate(58)" />
+        <path d="M-73-52 73 52M-77-50l8-1 0-8M77 50l-8 1v8" stroke-linecap="round" />
+      </g>
+      <circle cx="-65" cy="46" r="5" fill="#f4d39b" stroke="#412c35" stroke-width="1.5" />
+      <circle cx="39" cy="63" r="3.5" fill="#e4a96f" stroke="#412c35" />
+    </g>
+    <g fill="#edc988">
+      <use href="#spark" class="star" transform="translate(-151 -55)" />
+      <use href="#spark" class="star star-offset" transform="translate(148 -68) scale(.85)" />
+      <use href="#spark" class="star" transform="translate(146 56) scale(.6)" />
+      <circle cx="-135" cy="53" r="1.7" />
+      <circle cx="127" cy="-93" r="1.4" />
+    </g>
+    <circle r="17" fill="#34212a" stroke="url(#brass)" stroke-width="1.5" />
+    <use href="#spark" fill="#f5d69d" transform="scale(1.5)" />
+    <path d="M-18 117Q-16 128-34 133H34Q16 128 18 117M-51 140H51" fill="none" stroke="url(#brass)" stroke-width="1.5" />
+  </g>
+</svg>
