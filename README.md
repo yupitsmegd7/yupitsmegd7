@@ -2,9 +2,9 @@
   <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/hinata-volleyball-spike.mp4" title="Download the Haikyu!! The Dumpster Battle movie excerpt"><picture><source
       media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/hinata-volleyball-spike.jpg" /><img
       src="assets/hinata-volleyball-spike.webp" width="350" alt="Shoyo Hinata soars above the blockers and spikes the volleyball in Haikyu!! The Dumpster Battle" /></picture></a>
-  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-yuno-full-arm.mp4" title="Download the full-arm Asta and Yuno fist bump"><picture><source
-      media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-yuno-full-arm.jpg" /><img
-      src="assets/asta-yuno-full-arm.webp" width="350" alt="Asta and Yuno raise their arms, touch fists, and drop their arms back down" /></picture></a>
+  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-yuno-original-fist-bump.mp4" title="Download the original Black Clover fist bump in 1080p"><picture><source
+      media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-yuno-original-fist-bump.jpg" /><img
+      src="assets/asta-yuno-original-fist-bump.webp" width="350" alt="Asta and Yuno bump fists against a glowing sunset in the Black Clover anime" /></picture></a>
 </p>
 
 <p align="center">
