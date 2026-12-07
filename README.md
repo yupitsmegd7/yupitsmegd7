@@ -1,4 +1,13 @@
 <p align="center">
+  <a href="assets/asta-loop.mp4" title="Watch the four-second video">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-still.jpg" />
+      <img src="assets/asta-loop.gif" width="360" alt="Watch the four-second animation of Asta from Black Clover" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <img src="assets/atelier.svg" width="100%" alt="Gourav Dutta — Machine learning and web development. A gilded astrolabe turns on a Renaissance-inspired manuscript cover." />
 </p>
 
