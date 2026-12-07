@@ -1,16 +1,10 @@
 <p align="center">
-  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-loop.mp4?v=devil-union" title="Download Asta's True Devil Union transformation">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-still.jpg?v=devil-union" />
-      <img src="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-loop.gif?v=devil-union" width="350" alt="Asta transforms into True Devil Union. Download the four-second MP4." />
-    </picture>
-  </a>
-  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-yuno-fist-bump.mp4" title="Download the Asta and Yuno fist bump">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-yuno-fist-bump.jpg" />
-      <img src="assets/asta-yuno-fist-bump.gif" width="350" alt="Asta and Yuno fist bump. Download the four-second MP4." />
-    </picture>
-  </a>
+  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/hinata-volleyball-spike.mp4" title="Download the Haikyu!! The Dumpster Battle movie excerpt"><picture><source
+      media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/hinata-volleyball-spike.jpg" /><img
+      src="assets/hinata-volleyball-spike.webp" width="350" alt="Shoyo Hinata soars above the blockers and spikes the volleyball in Haikyu!! The Dumpster Battle" /></picture></a>
+  <a href="https://github.com/yupitsmegd7/yupitsmegd7/raw/refs/heads/main/assets/asta-yuno-full-arm.mp4" title="Download the full-arm Asta and Yuno fist bump"><picture><source
+      media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yupitsmegd7/yupitsmegd7/main/assets/asta-yuno-full-arm.jpg" /><img
+      src="assets/asta-yuno-full-arm.webp" width="350" alt="Asta and Yuno raise their arms, touch fists, and drop their arms back down" /></picture></a>
 </p>
 
 <p align="center">
