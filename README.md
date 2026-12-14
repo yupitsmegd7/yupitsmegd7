@@ -29,44 +29,64 @@ I’m also the **OpenAI Student Collective Campus Lead at KIIT** and write stori
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔄 Local · File & Creative Toolbox</h3>
-<p>Convert documents, images, audio and video directly in the browser. A 500 MB batch queue, layout-aware document modes, English/Hindi OCR and six creative tools keep everyday file work in one place.</p>
-<p><code>React</code> <code>Vite</code> <code>FFmpeg.wasm</code> <code>Tesseract.js</code></p>
-<p><a href="https://github.com/yupitsmegd7/Local">Explore code ↗</a> · <a href="https://localconverter-flame.vercel.app/">Live app ↗</a></p>
+<h3>🛰️ Simulation.io · Fieldwork</h3>
+<a href="https://simulationio.vercel.app/"><img src="assets/projects/simulation-io.jpg" width="100%" alt="Fieldwork’s four simulation labs and a diagram of the forces on a drone" /></a>
+<p>Fly a drone, drive a lunar rover or bend a free kick in 3D. Change the wind or spin and compare the results in your field notebook.</p>
+<p><code>JavaScript</code> <code>Three.js</code> <code>WebGL</code></p>
+<p><a href="https://github.com/yupitsmegd7/Simulation.io">Explore code ↗</a> · <a href="https://simulationio.vercel.app/">Open the lab ↗</a></p>
 </td>
+<td width="50%" valign="top">
+<h3>📖 Dharma Gita · Read, Reflect, Practice</h3>
+<a href="https://dharma-gita-five.vercel.app/"><img src="assets/projects/dharma-gita.jpg" width="100%" alt="Dharma Gita’s chapter and verse reader, illustrated with Krishna and Arjuna" /></a>
+<p>Explore all 18 chapters of the Bhagavad Gita in Sanskrit, Hindi or English, with verse explanations and prompts for daily reflection.</p>
+<p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Local search</code></p>
+<p><a href="https://github.com/yupitsmegd7/Dharma_Gita">Explore code ↗</a> · <a href="https://dharma-gita-five.vercel.app/">Read the Gita ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🍂 Safar-e-Rachna · Literary Journal</h3>
+<a href="https://safar-e-rachna.vercel.app/"><img src="assets/projects/safar-e-rachna.jpg" width="100%" alt="Safar-e-Rachna’s journal homepage with a framed landscape and a link to explore the writing" /></a>
+<p>Browse my poems, articles and reviews, discover a random piece or try a timed writing prompt at the writer’s desk.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
+<p><a href="https://github.com/yupitsmegd7/Safar-e-Rachna">Explore code ↗</a> · <a href="https://safar-e-rachna.vercel.app/">Read the journal ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🔄 Local · File &amp; Creative Toolbox</h3>
+<a href="https://localconverter-flame.vercel.app/"><img src="assets/projects/local.jpg" width="100%" alt="Local’s document converter with a file drop area and output format selector" /></a>
+<p>Convert documents, images, audio and video in your browser. Process files in batches or extract text in English and Hindi.</p>
+<p><code>React</code> <code>Vite</code> <code>FFmpeg.wasm</code> <code>Tesseract.js</code></p>
+<p><a href="https://github.com/yupitsmegd7/Local">Explore code ↗</a> · <a href="https://localconverter-flame.vercel.app/">Open Local ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚡ Studio Rush Game · Live Quiz</h3>
+<a href="https://studio-rush-game.vercel.app/"><img src="assets/projects/studio-rush-game.jpg" width="100%" alt="Studio Rush’s game PIN entry screen for joining a live quiz" /></a>
+<p>Host a live quiz with questions imported from Excel. Players join by PIN on their phones and compete on a live leaderboard.</p>
+<p><code>JavaScript</code> <code>Node.js</code> <code>Neon Postgres</code></p>
+<p><a href="https://github.com/yupitsmegd7/Studio_Rush_Game">Explore code ↗</a> · <a href="https://studio-rush-game.vercel.app/">Play Studio Rush ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🧠 DSA_Verse · Learning Atelier</h3>
+<a href="https://github.com/yupitsmegd7/DSA_Verse#open-your-own-atelier"><img src="assets/projects/dsa-verse.jpg" width="100%" alt="DSA Verse’s question atlas with topic collections, practice progress and the function lab" /></a>
+<p>Tackle 1,000 exercises across 25 topics in data structures and algorithms. Trace code in C, Java or Python and revisit past mistakes.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>React</code> <code>Adaptive practice</code></p>
+<p><a href="https://github.com/yupitsmegd7/DSA_Verse">Explore code ↗</a> · <a href="https://github.com/yupitsmegd7/DSA_Verse#open-your-own-atelier">Run locally ↗</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🌍 Prithvi · Disaster Observatory</h3>
 <p>Explore five hazard views across ten Indian areas, environmental feeds, historical charts and preparedness simulations. Includes separate rainfall and dry-week ML experiments; the live dashboard is a research screening prototype.</p>
 <p><code>TypeScript</code> <code>React</code> <code>Python</code> <code>scikit-learn</code></p>
 <p><a href="https://github.com/yupitsmegd7/Prithvi-Disaster_Management">Explore code ↗</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>⚖️ Nyaya · Legal Information</h3>
 <p>An Indian legal-information portal with a rights atlas, searchable law and crime entries, official-source statistics, practical guides and helplines. Its situation finder supports optional cited AI explanations.</p>
 <p><code>React</code> <code>TypeScript</code> <code>Vinext</code> <code>API routes</code></p>
 <p><a href="https://github.com/yupitsmegd7/Nyaya">Explore code ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🧠 DSA Verse · Learning Atelier</h3>
-<p>An adaptive DSA tutor with 16 topics, C/Java/Python examples, graded practice, spaced reviews, a connected mastery map and a mistake journal. Includes a hackathon news observatory and four visual themes.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>React</code> <code>Adaptive practice</code></p>
-<p><a href="https://github.com/yupitsmegd7/DSA_Verse">Explore code ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🍂 Safar-e-Rachna · Literary Journal</h3>
-<p>A home for poems, articles and reviews, pairing a dark-academia aesthetic with author publishing, reader likes and comments, fuzzy search, related posts and a timed writing practice desk.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
-<p><a href="https://github.com/yupitsmegd7/Safar-e-Rachna">Explore code ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>📖 Dharma Gita · Read, Reflect, Practice</h3>
-<p>A multilingual scripture companion with 18 Gita chapters, 54 mantra passages, 24 curated reading paths and daily habit practice. Source-linked teachings meet an illustrated, animated reading experience.</p>
-<p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Local search</code></p>
-<p><a href="https://github.com/yupitsmegd7/Dharma_Gita">Explore code ↗</a> · <a href="https://dharma-gita-five.vercel.app/">Hosted preview ↗</a></p>
 </td>
 </tr>
 </table>
@@ -89,13 +109,7 @@ I’m also the **OpenAI Student Collective Campus Lead at KIIT** and write stori
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>🛰️ Fieldwork · Simulation Lab</h3>
-<p>Interactive 3D experiments with drone flight, lunar exploration, and football trajectories. Change conditions and see the response.</p>
-<p><code>JavaScript</code> <code>Three.js</code> <code>WebGL</code></p>
-<p><a href="https://github.com/yupitsmegd7/Simulation.io">Explore code ↗</a></p>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3>🛡️ Signal · Spam Detector</h3>
 <p>An NLP web app that classifies messages as spam, authentic, or uncertain, with confidence scores and a simple interface.</p>
 <p><code>Python</code> <code>spaCy</code> <code>Flask</code> <code>NLP</code></p>
