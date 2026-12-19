@@ -45,11 +45,11 @@ I’m also the **OpenAI Student Collective Campus Lead at KIIT** and write stori
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🍂 Safar-e-Rachna · Literary Journal</h3>
-<a href="https://safar-e-rachna.vercel.app/"><img src="assets/projects/safar-e-rachna.jpg" width="100%" alt="Safar-e-Rachna’s journal homepage with a framed landscape and a link to explore the writing" /></a>
-<p>Browse my poems, articles and reviews, discover a random piece or try a timed writing prompt at the writer’s desk.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
-<p><a href="https://github.com/yupitsmegd7/Safar-e-Rachna">Explore code ↗</a> · <a href="https://safar-e-rachna.vercel.app/">Read the journal ↗</a></p>
+<h3>🔎 Repo Reverb · Interactive Code Tours</h3>
+<a href="https://github.com/yupitsmegd7/Repo_Reverb#how-repo-reverb-works"><img src="assets/projects/repo-reverb.jpg" width="100%" alt="Repo Reverb’s homepage with a GitHub link field and a Create tour button beside a flowering cherry tree" /></a>
+<p>Paste a public GitHub link to see how files connect, explore a workflow map and generate a narrated video with speaker notes.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>React</code> <code>ONNX Runtime</code></p>
+<p><a href="https://github.com/yupitsmegd7/Repo_Reverb">Explore code ↗</a> · <a href="https://github.com/yupitsmegd7/Repo_Reverb/raw/refs/heads/main/public/media/sample.mp4">1-minute demo ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🔄 Local · File &amp; Creative Toolbox</h3>
